@@ -80,14 +80,14 @@
 };
 
 &qusb_phy_0 {
-	status = "okay";
+	status = "disabled";
 };
 
 &ssphy_0 {
-	status = "okay";
+	status = "disabled";
 };
 
 &usb3 {
 	dr_mode = "host";
-	status = "okay";
+	status = "disabled";
 };
