@@ -68,7 +68,6 @@ jobs:
         echo "error 1 if TARGET_DEVICE not set in .config" 
         grep '^CONFIG_TARGET_DEVICE.*y$' $OPENWRT_PATH/.config
         echo -e "$(nproc) thread compile"
-        make download -j$(nproc)
         make -j$(nproc) || make -j1 V=s
         echo "status=success" >> $GITHUB_OUTPUT
         echo "DATE=$(date +"%Y-%m-%d %H:%M:%S")" >> $GITHUB_ENV
